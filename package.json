@@ -1,5 +1,5 @@
 {
-	"name": "aoc-2025",
+	"name": "aoc-2026",
 	"type": "module",
 	"scripts": {
 		"get": "bun run scripts/get.ts",

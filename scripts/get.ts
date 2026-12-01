@@ -24,7 +24,7 @@ if (!AOC_COOKIE || !AOC_REPO || !AOC_CONTACT) {
 
 await Bun.write(`${dayDir}/.keep`, "");
 
-const year = 2025;
+const year = 2026;
 const inputUrl = `https://adventofcode.com/${year}/day/${dayNum}/input`;
 
 console.log(`🎄 Fetching input for day ${dayNum}...`);
